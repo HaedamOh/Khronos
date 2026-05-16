@@ -6,12 +6,12 @@ launch:
   - arg: {name: output_dir, default: '$(find-pkg-share khronos_ros)/../output'}
   # Semantics: Configure to use GT / Openset
   - arg: {name: use_gt_semantics, default: 'true'}
-  - arg: {name: use_openset_semantics, default: 'false'}
-  - arg: {name: use_gt_frame, default: 'true'}
+  - arg: {name: use_openset_semantics, default: 'true'}
+  - arg: {name: use_gt_frame, default: 'false'}
   - arg: {name: paused, default: 'false'}
   # Dataset: tesse_cd_office, tesse_cd_apartment
-  - arg: {name: dataset, default: tesse_cd_office}
-  - arg: {name: bag_dir, default: /data/datasets/khronos/tesse_cd/ros2_converted}
+  - arg: {name: dataset, default: tesse_cd_apartment}
+  - arg: {name: bag_dir, default: /home/shared/haedam_change_detection_data/Khronos_dataset/tesse_cd}
   - arg: {name: play_rate, default: '1'}
 
   # Mapper: uHumans2.yaml, ground_truth.yaml
